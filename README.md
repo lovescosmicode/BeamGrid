@@ -3,7 +3,7 @@ meteor-x-editable
 
 The [x-editable](http://vitalets.github.io/x-editable/) in-place editor with Twitter Bootstrap, repackaged for Meteor.
 
-# Install
+# XTDB
 
 ```
 meteor add natestrauser:x-editable-bootstrap
